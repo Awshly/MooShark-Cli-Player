@@ -4,6 +4,8 @@ This repository contains the x86_64 Arch Linux package and Pacman database for
 MooShark CLI. It contains installable binaries and repository metadata, not the
 application source code.
 
+![MooShark CLI running in a terminal](mooshark-screenshot.svg)
+
 ## Install on Arch Linux or CachyOS
 
 Add this to `/etc/pacman.conf`:
@@ -26,5 +28,5 @@ signature. For a public repository, users should verify the download source and
 repository owner.
 
 The player supports directory browsing, queue add/remove/clear, M3U playlist
-save/load, playback progress, and volume controls. Playlists are stored under
-`~/.config/mooshark/playlists/`.
+save/load, playback progress, volume controls, repeat modes, and shuffle.
+Playlists are stored under `~/.config/mooshark/playlists/`.
