@@ -24,3 +24,7 @@ The package depends on `ffmpeg` for audio playback. The repository package is
 currently unsigned; `SigLevel = Optional` allows Pacman to install it without a
 signature. For a public repository, users should verify the download source and
 repository owner.
+
+The player supports directory browsing, queue add/remove/clear, M3U playlist
+save/load, playback progress, and volume controls. Playlists are stored under
+`~/.config/mooshark/playlists/`.
