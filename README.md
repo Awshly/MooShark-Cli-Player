@@ -29,4 +29,5 @@ repository owner.
 
 The player supports directory browsing, queue add/remove/clear, M3U playlist
 save/load, playback progress, volume controls, repeat modes, and shuffle.
+Press `l` in the queue to browse saved playlists and load one with `Enter`.
 Playlists are stored under `~/.config/mooshark/playlists/`.
