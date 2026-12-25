@@ -1,0 +1,26 @@
+# MooShark CLI binary repository
+
+This repository contains the x86_64 Arch Linux package and Pacman database for
+MooShark CLI. It contains installable binaries and repository metadata, not the
+application source code.
+
+## Install on Arch Linux or CachyOS
+
+Add this to `/etc/pacman.conf`:
+
+```ini
+[mooshark]
+Server = https://raw.githubusercontent.com/awshly/MooShark-Cli-Player/main/$arch
+SigLevel = Optional
+```
+
+Then install or update:
+
+```sh
+sudo pacman -Syu mooshark-cli
+```
+
+The package depends on `ffmpeg` for audio playback. The repository package is
+currently unsigned; `SigLevel = Optional` allows Pacman to install it without a
+signature. For a public repository, users should verify the download source and
+repository owner.
