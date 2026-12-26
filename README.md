@@ -1,8 +1,7 @@
 # MooShark CLI binary repository
 
-This repository contains the x86_64 Arch Linux package and Pacman database for
-MooShark CLI. It contains installable binaries and repository metadata, not the
-application source code.
+This repository contains installable x86_64 packages and repository metadata
+for MooShark CLI. It contains release binaries, not the application source code.
 
 ![MooShark CLI running in a terminal](mooshark-screenshot.svg)
 
@@ -31,3 +30,29 @@ The player supports directory browsing, queue add/remove/clear, M3U playlist
 save/load, playback progress, volume controls, repeat modes, and shuffle.
 Press `l` in the queue to browse saved playlists and load one with `Enter`.
 Playlists are stored under `~/.config/mooshark/playlists/`.
+
+## Debian and Ubuntu
+
+Download the `.deb` from this repository, then install it with:
+
+```sh
+sudo apt install ./mooshark-cli_0.1.0-6_amd64.deb
+```
+
+This build requires glibc 2.39 or newer (Ubuntu 24.04+ / current Debian).
+
+## Fedora and other RPM-based distributions
+
+Download the `.rpm` from this repository, then install it with:
+
+```sh
+sudo dnf install ./mooshark-cli-0.1.0-6.x86_64.rpm
+```
+
+The RPM requires glibc 2.39+ and `ffmpeg` (including `ffplay`). On Fedora,
+enable a repository that provides FFmpeg if it is not already available.
+
+Direct package downloads:
+
+- [Debian/Ubuntu `.deb`](packages/debian/mooshark-cli_0.1.0-6_amd64.deb)
+- [RPM `.rpm`](packages/rpm/mooshark-cli-0.1.0-6.x86_64.rpm)
